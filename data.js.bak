@@ -1,0 +1,54 @@
+// ===== EDITAR ACÁ =====
+const TORNEO = 'Reich Invitational';           // nombre del torneo (cuando lo tengas)
+const REGION = 'las';              // región para los links de League of Graphs
+const BO = { fecha: 3, semis: 3, final: 5 }; // Best of por fase
+
+// players: 'Nombre#TAG'. Sin '#' = pendiente (sin link). Logo: assets/logos/<id>.png
+const TEAMS = [
+  { id: 'ygg1', name: 'YGG 1', logo: 'assets/logos/ygg1.png', players: ['GeorgeMyte#YGG', 'GetRektSai#YGG', 'Shirox#YGG', 'Mato#YGG', 'Pandora#YGG'] },
+  { id: 'ygg2', name: 'YGG 2', logo: 'assets/logos/ygg2.png', players: ['ElJoan#LAS', 'papadepchero#YGG', 'RefuerzoDeJamon#YGG', 'Kaiv#YGG', 'AleSze#YGG'] },
+  { id: 'tr1', name: 'TR 1', logo: 'assets/logos/tr1.png', players: ['ManSit0#URU', 'TR Sora#ete', 'BAIFO#GOAT', 'TR skaip#NASHE', 'TR Bully#ARC'] },
+  { id: 'tr2', name: 'TR 2', logo: 'assets/logos/tr2.png', players: ['ProyectoSG#LAS', 'pucho#URU', 'MilanesaEnjoyer#LAS', 'R34 kaisa#00000', 'TR zero#ete'] },
+  { id: 'hlf', name: 'HLF', logo: 'assets/logos/hlf.png', players: ['TR Mate#HLF', 'Giova#HLF', 'Amadeus#HLF', 'Gabys#upset', 'Yu Narukami#HLF'] },
+  { id: 'clg', name: 'CLG', logo: 'assets/logos/clg.png', players: ['Cloverston#LAS', 'Niigkaku#NGK', 'Karmiakabane#LAS', 'CLG Kevincitoo12#2002', 'Caldo de Gato#LAS'] },
+];
+
+// Foto de perfil: ID del ícono de LoL por player, ej: 'GeorgeMyte#YGG': 4568
+const ICONS = {
+  "GeorgeMyte#YGG": 6499,
+  "GetRektSai#YGG": 6092,
+  "Shirox#YGG": 6806,
+  "Mato#YGG": 6251,
+  "Pandora#YGG": 3543,
+  "ElJoan#LAS": 3863,
+  "papadepchero#YGG": 784,
+  "Kaiv#YGG": 7333,
+  "AleSze#YGG": 5970,
+  "TR Mate#HLF": 6638,
+  "BAIFO#GOAT": 539,
+  "TR skaip#NASHE": 6793,
+  "ManSit0#URU": 6379,
+  "pucho#URU": 6296,
+  "MilanesaEnjoyer#LAS": 3798,
+  "R34 kaisa#00000": 6882,
+  "TR zero#ete": 1212,
+  "Cloverston#LAS": 7332,
+  "Niigkaku#NGK": 5917,
+  "Karmiakabane#LAS": 6503,
+  "CLG Kevincitoo12#2002": 7249,
+  "Caldo de Gato#LAS": 5639
+};
+const RANKS = {};
+const MASTERY = {};
+
+// Partidos: [local, visitante, scoreLocal, scoreVisitante] (scores opcionales)
+const FECHAS = [
+  [['ygg1', 'clg'], ['tr1', 'ygg2'], ['hlf', 'tr2']],
+  [['ygg1', 'ygg2'], ['clg', 'tr2'], ['tr1', 'hlf']],
+  [['ygg1', 'tr2'], ['ygg2', 'hlf'], ['clg', 'tr1']],
+  [['ygg1', 'hlf'], ['tr2', 'tr1'], ['ygg2', 'clg']],
+  [['ygg1', 'tr1'], ['hlf', 'clg'], ['tr2', 'ygg2']],
+];
+// Playoffs: ids de equipo o texto libre; se reemplazan a mano al definirse
+const SEMIS = [['1° puesto', '4° puesto'], ['2° puesto', '3° puesto']];
+const FINAL = [['Ganador SF 1', 'Ganador SF 2']];
