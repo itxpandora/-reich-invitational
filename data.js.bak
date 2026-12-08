@@ -8,7 +8,7 @@ const TEAMS = [
   { id: 'ygg1', name: 'YGG 1', logo: 'assets/logos/ygg1.png', players: ['GeorgeMyte#YGG', 'GetRektSai#YGG', 'Shirox#YGG', 'Mato#YGG', 'Pandora#YGG'] },
   { id: 'ygg2', name: 'YGG 2', logo: 'assets/logos/ygg2.png', players: ['ElJoan#LAS', 'papadepchero#YGG', 'RefuerzoDeJamon#YGG', 'Kaiv#YGG', 'AleSze#YGG'] },
   { id: 'tr1', name: 'TR 1', logo: 'assets/logos/tr1.png', players: ['ManSit0#URU', 'TR Sora#ete', 'BAIFO#GOAT', 'TR skaip#NASHE', 'TR Bully#ARC'] },
-  { id: 'tr2', name: 'TR 2', logo: 'assets/logos/tr2.png', players: ['ProyectoSG#LAS', 'pucho#URU', 'MilanesaEnjoyer#LAS', 'R34 kaisa#00000', 'TR zero#ete'] },
+  { id: 'tr2', name: 'TR 2', logo: 'assets/logos/tr2.png', players: ['ProyectoSG#LAS', 'pucho#URU', 'MilanesaEnj0yer#LAS', 'R34 kaisa#00000', 'TR zero#ete'] },
   { id: 'hlf', name: 'HLF', logo: 'assets/logos/hlf.png', players: ['TR Mate#HLF', 'Giova#HLF', 'Amadeus#HLF', 'Gabys#upset', 'Yu Narukami#HLF'] },
   { id: 'clg', name: 'CLG', logo: 'assets/logos/clg.png', players: ['Cloverston#LAS', 'Niigkaku#NGK', 'Karmiakabane#LAS', 'CLG Kevincitoo12#2002', 'Caldo de Gato#LAS'] },
 ];
@@ -29,7 +29,7 @@ const ICONS = {
   "TR skaip#NASHE": 6793,
   "ManSit0#URU": 6379,
   "pucho#URU": 6296,
-  "MilanesaEnjoyer#LAS": 3798,
+  "MilanesaEnj0yer#LAS": 3798,
   "R34 kaisa#00000": 6882,
   "TR zero#ete": 1212,
   "Cloverston#LAS": 7332,

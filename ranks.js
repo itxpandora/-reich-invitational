@@ -15,6 +15,6 @@ const RANK_OVERRIDES = {
   'Kaiv#YGG': ['GOLD'],
   'AleSze#YGG': ['MASTER'],
   // Otros
-  'MilanesaEnjoyer#LAS': ['GRANDMASTER'],
+  'MilanesaEnj0yer#LAS': ['GRANDMASTER'],
   'CLG Kevincitoo12#2002': ['SILVER'],
 };
