@@ -121,3 +121,11 @@ const FECHAS = [
 // Playoffs: ids de equipo o texto libre; se reemplazan a mano al definirse
 const SEMIS = [['1° puesto', '4° puesto'], ['2° puesto', '3° puesto']];
 const FINAL = [['Ganador SF 1', 'Ganador SF 2']];
+const ROLES = {};
+const LOSER_SEMIS = [['Perdedor SF 1', 'Perdedor SF 2', null, null]];
+const LOSER_FINAL = [['Perdedor Final', 'Ganador LB 1', null, null]];
+const GRAND_FINAL = [['Ganador Final', 'Ganador LB 2', null, null]];
+
+// Puntos iniciales para la tabla de posiciones; se administran desde el panel.
+const POINTS = Object.fromEntries(TEAMS.map(t => [t.id, 0]));
+

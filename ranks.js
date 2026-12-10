@@ -17,5 +17,4 @@ const RANK_OVERRIDES = {
   // Otros
   'MilanesaEnj0yer#LAS': ['GRANDMASTER'],
   'CLG Kevincitoo12#2002': ['SILVER'],
-  'TR skaip#NASHE': ['MASTER'],
 };

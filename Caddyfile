@@ -1,0 +1,4 @@
+reich-invitational.duckdns.org {
+    encode gzip
+    reverse_proxy torneo:3000
+}

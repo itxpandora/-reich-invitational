@@ -1,0 +1,9 @@
+.git
+node_modules
+work
+outputs
+data.js.bak
+*.tmp
+.env
+duckdns.env
+persist-data
