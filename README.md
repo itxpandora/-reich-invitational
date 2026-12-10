@@ -2,6 +2,8 @@
 
 Sitio del Reich Invitational con panel administrativo. Permite gestionar equipos, subir sus escudos, asignar roles a jugadores, editar sus perfiles, modificar calendario y resultados, administrar playoffs y puntos, y sincronizar perfiles desde Riot API.
 
+Link: https://reich-invitational.duckdns.org/index.html
+
 ## Ubuntu y Docker Compose
 
 Se necesita Docker Engine y Docker Compose. Node.js se instala dentro de la imagen.
@@ -34,7 +36,7 @@ cp -a persist-data "$HOME/torneo-persist-data-backup"
 
 ## Panel
 
-Inicia sesión con **pandora** / **batman**. En **Equipos y jugadores**, elige una foto o escudo desde tu dispositivo; se sube y queda guardado automáticamente. El resto de cambios se guarda con **Guardar cambios**.
+En **Equipos y jugadores**, elige una foto o escudo desde tu dispositivo; se sube y queda guardado automáticamente. El resto de cambios se guarda con **Guardar cambios**.
 
 En **Tabla de posiciones**, asigna puntos manualmente. La tabla pública se ordena de mayor a menor y resalta al equipo que va primero. En **Partidos** y **Playoffs**, carga marcadores para destacar ganadores. En cada perfil de jugador puedes editar rango, división, puntos de liga, ícono y maestrías.
 
