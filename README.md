@@ -2,7 +2,7 @@
 
 Sitio del Reich Invitational con panel administrativo. Permite gestionar equipos, subir sus escudos, asignar roles a jugadores, editar sus perfiles, modificar calendario y resultados, administrar playoffs y puntos, y sincronizar perfiles desde Riot API.
 
-Link: https://reich-invitational.duckdns.org/index.html
+Link: https://reich-invitational.duckdns.org
 
 ## Ubuntu y Docker Compose
 
